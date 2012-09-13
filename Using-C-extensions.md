@@ -16,7 +16,6 @@ ln -s ../../build/lib.*/nhlib/geo/*.so .
 
 ### Run tests
 <pre>
-nosetests
+nosetests --with-doctest
 </pre>
 If you do not see a warning message of the form "RuntimeWarning: geodetic speedups are not available", then the you have installed the C extensions correctly.
-

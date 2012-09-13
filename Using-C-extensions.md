@@ -1,0 +1,22 @@
+### Pre-requisites
+We Assume that you have already:
+*  cloned the nhlib git repository
+*  installed a C compiler and linker
+
+### Building the extension
+<pre>
+python setup.py build_ext
+</pre>
+
+### Install symlinks (Unix-like systems only...)
+<pre>
+cd nhlib/geo
+ln -s ../../build/lib.*/nhlib/geo/*.so .
+</pre>
+
+### Run tests
+<pre>
+nosetests
+</pre>
+If you do not see a warning message of the form "RuntimeWarning: geodetic speedups are not available", then the you have installed the C extensions correctly.
+

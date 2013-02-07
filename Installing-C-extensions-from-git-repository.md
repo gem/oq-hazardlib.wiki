@@ -12,8 +12,8 @@ python setup.py build_ext
 
 ### Install symlinks (Unix-like systems only...)
 <pre>
-cd nhlib/geo
-ln -s ../../build/lib.*/nhlib/geo/*.so .
+cd hazardlib/geo
+ln -s ../../build/lib.*/openquake/hazardlib/geo/*.so .
 </pre>
 
 ### Run tests

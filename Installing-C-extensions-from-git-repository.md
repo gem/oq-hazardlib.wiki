@@ -13,7 +13,7 @@ python setup.py build_ext
 ### Install symlinks (Unix-like systems only...)
 <pre>
 cd hazardlib/geo
-ln -s ../../build/lib.*/openquake/hazardlib/geo/*.so .
+ln -s ../../../build/lib.*/openquake/hazardlib/geo/*.so .
 </pre>
 
 ### Run tests

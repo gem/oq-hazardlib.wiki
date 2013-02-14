@@ -1,18 +1,18 @@
 ### Pre-requisites
 We Assume that you have already:
-*  cloned the nhlib git repository
+*  cloned the hazardlib git repository
 *  installed a C compiler and linker
 
 
 ### Building the extension
-cd into the top-level directory of the nhlib git repository
+cd into the top-level directory of the hazardlib git repository
 <pre>
 python setup.py build_ext
 </pre>
 
 ### Install symlinks (Unix-like systems only...)
 <pre>
-cd hazardlib/geo
+cd openquake/hazardlib/geo
 ln -s ../../../build/lib.*/openquake/hazardlib/geo/*.so .
 </pre>
 

@@ -1,1 +1,1 @@
-Welcome to the nhlib wiki!
+Welcome to the OpenQuake Hazard Library wiki!

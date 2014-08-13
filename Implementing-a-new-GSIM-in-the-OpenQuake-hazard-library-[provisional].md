@@ -21,5 +21,7 @@ http://legacy.python.org/dev/peps/pep-0008/
 
 - When tests are passing, update the forked repository, rerun test and if everything is still them open a pull request. To run the full suite of tests you must open a terminal and run the commands:
 
-`$ cd <hazardlib root dir>`<br>
-`$ nosetests`
+<pre>
+$ cd <hazardlib root dir>
+$ nosetests
+</pre>

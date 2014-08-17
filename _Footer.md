@@ -1,0 +1,1 @@
+Feedback on the current document and suggestions for a possible improvement are very welcome. Please use the OpenQuake-engine users mailing list to communicate with the GEM science team https://groups.google.com/forum/?fromgroups#!forum/openquake-users

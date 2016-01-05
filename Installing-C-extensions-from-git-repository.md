@@ -20,4 +20,4 @@ ln -s ../../../build/lib.*/openquake/hazardlib/geo/*.so .
 <pre>
 nosetests --with-doctest
 </pre>
-If you do not see a warning message of the form "RuntimeWarning: geodetic speedups are not available", then the you have installed the C extensions correctly.
+If you do not see a warning message of the form "RuntimeWarning: geodetic speedups are not available", then you have installed the C extensions correctly.

@@ -3,7 +3,7 @@ The OpenQuake engine supports GMPEs defined through a set of tables instead of t
 The .hdf5 file has the following structure:
 
     - Dataset
-        - name: Magnitude
+        - name: Distances
     - Dataset
         - name: Mw
     - Group
@@ -11,6 +11,8 @@ The .hdf5 file has the following structure:
     - Group
         - name: Total 
 
+The `Distances` dataset contains a vector of `m` magnitude values and has one attribute called `metric`. The value of this attribute corresponds to one of the site-rupture metrics supported by the OpenQuake-engine such as `rhypo` or `rjb`.
 
+The `Mw` contains 
 
 

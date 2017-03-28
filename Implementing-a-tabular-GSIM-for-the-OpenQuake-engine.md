@@ -26,5 +26,4 @@ The additional group is used to define the standard deviation. When only the tot
 
 Let's consider one of the .hdf5 tables used in the hazardlib to regularly test the tabular GMPE implementation. This file can be downloaded [here](https://github.com/gem/oq-hazardlib/blob/master/openquake/hazardlib/tests/gsim/data/gsimtables/Wcrust_rjb_med.hdf5)
 
-Using the [HDFview]() application it's possible the structure of this file. This file has a structure exactly as 
-
+Using the [HDFview]() application it's possible to explore the structure of this file, which follows closely the description provided above.

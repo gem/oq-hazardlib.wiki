@@ -13,8 +13,16 @@ The .hdf5 file has the following structure:
     - Group
         - name: Total 
 
-The `Distances` dataset contains a vector of `m` magnitude values and has one attribute called `metric`. The value of the `metric` attribute corresponds to one of the possible labels specifying the site-rupture metrics supported by the OpenQuake-engine (e.g. `rhypo`, `rjb`, 'rrup'; see [here](https://github.com/gem/oq-hazardlib/blob/master/openquake/hazardlib/gsim/base.py#L789)).
+The `Distances` dataset contains a vector of `d` magnitude values and has one attribute called `metric`. The value of the `metric` attribute corresponds to one of the possible labels specifying the site-rupture metrics supported by the OpenQuake-engine (e.g. `rhypo`, `rjb`, `rrup`; see [here](https://github.com/gem/oq-hazardlib/blob/master/openquake/hazardlib/gsim/base.py#L789) for a comprehensive list).
 
-The `Mw` contains a vector of magnitude values spanning the entire range of magnitudes admitted by the GMPE.
+The `Mw` contains a vector of 'm' magnitude values spanning the entire range of magnitudes admitted by the GMPE.
 
+`IMLs` is a group containing as many datasets as the number of intensity measure types supported plus one dataset denominated `T` with the periods used for the definition of spectral accelerations. The names of the datasets currently admitted are:
+`PGA`, `PGV`, `SA`, `T`
+
+The additional group is used to define the standard deviation. When only the total standard deviation is available the name of the group is `TOTAL`.
+
+## Example
+
+Let's consider one of the .hdf5 tables used in the hazardlib to regularly test the tabular GMPE implementation. This file can be downloaded [here](https://github.com/gem/oq-hazardlib/blob/master/openquake/hazardlib/tests/gsim/data/gsimtables/Wcrust_rjb_med.hdf5)
 
